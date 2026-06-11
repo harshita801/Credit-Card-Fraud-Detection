@@ -18,7 +18,7 @@ This project aims to build a robust fraud detection system by:
 
 ---
 
-## Deployment Link :-
+## Deployment Link :- https://credit-card-fraud-detection-jbzzzaigcekdkzgarpw6tz.streamlit.app/
 
 ---
 
